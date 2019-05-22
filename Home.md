@@ -2,6 +2,6 @@ Welcome to the VousTube wiki!
 
 # VousTube Design Documents
 
-* 
+* [MVP Requirements](https://github.com/AlexandroStrauss/VousTube/wiki/MVP-Requirements)
 
-* Schema
+* [Schema](https://github.com/AlexandroStrauss/VousTube/wiki/Schema)
