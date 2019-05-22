@@ -61,3 +61,15 @@ index on [:video_id, :user_id], unique: true
 |user_id   |integer   |not null, foreign key, indexed   |
 
 index on [:comment_id, :user_id], unique: true
+
+#Subscriptions (join table)
+
+|column name   |type   |notes  |
+|---|---|---|
+|id   |integer   |not null, primary key   |
+|user_id   |integer   |not null, foreign key, indexed   |
+|channel_id   |integer   |not null, foreign key, indexed   |
+
+both user_id and channel_id point to a user: the former is the subscriber, the latter is the content creator they're subscribing to
+
+index on [:channel_id, :user_id], unique: true
