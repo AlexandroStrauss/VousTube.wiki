@@ -46,7 +46,7 @@
 * Only upvote tallies are made visible; clicking downvote presumably adds to a total somewhere in the backend that determines whether to show the comment
 * Can sort by newest comments or YouTube's weird "top comments" thing which seems to combine number of upvotes and recency (might simply sort by number of upvotes)
 
-Bonus: Channels and subscriptions
+**Bonus: Channels and subscriptions**
 * This, uh, seems like it should be a main feature?
 * Is there any genuine difference between a channel and the user who makes that channel? 
 * Users can both upload their own videos and subscribe to other users
