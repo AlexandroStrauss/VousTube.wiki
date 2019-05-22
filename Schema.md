@@ -62,7 +62,7 @@ index on [:video_id, :user_id], unique: true
 
 index on [:comment_id, :user_id], unique: true
 
-#Subscriptions (join table)
+# Subscriptions (join table)
 
 |column name   |type   |notes  |
 |---|---|---|
