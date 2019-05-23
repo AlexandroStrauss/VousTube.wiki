@@ -4,7 +4,7 @@
   entities: {
 
 
-
+//not really sure why the top line isn't rendering in MD?
 	users: {
         1: {
             id: 1,
@@ -67,7 +67,7 @@
     likes: {
         1: {
             id: 1,
-            is_like: false,
+            is_like: false, //allows likes and dislikes to be objects of the same type. this is a dislike
             video_id: 1,
             user_id: 3
         },
@@ -89,7 +89,7 @@
             id: 1,
             video_id: 1,
             author_id: 3,
-            parent_comment_id: null,
+            parent_comment_id: null,   //not every comment has a parent comment
             body: "I prefer more ethnonationalist dogwhistling with my gaming content 0/10"
         },
         2: {
@@ -105,7 +105,7 @@
             id: 1,
             comment_id: 1,
             user_id: 1,
-            is_like: false
+            is_like: false     //same as video likes/dislikes
         },
         2: {
             id: 2, 
@@ -117,7 +117,7 @@
     subscriptions: { 
         1: {
             id: 1,
-            user_id: 1,   //both user_id and channel_id are User instances
+            user_id: 1,   //both user_id and channel_id are User instances. the user here subscribes to a channel
             channel_id: 2
         },
         2: {
