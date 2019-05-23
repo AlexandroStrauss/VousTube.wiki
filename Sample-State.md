@@ -7,13 +7,10 @@
             authored_video_ids: [1, 3],
             authored_comment_ids: [2],
             subscribed_channel_ids: [2],  //perhaps these next four lines are overkill?
-
             liked_video_ids: [2],
             disliked_video_ids: [],
             liked_comment_ids: [],
             disliked_comment_ids: [1],
-
-
         }, 
         2: {
             id: 2, 
