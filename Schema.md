@@ -25,18 +25,6 @@
 
 * author_id references a user 
 
-# Likes
-|column name   |type   |notes  |
-|---|---|---|
-|id   |integer   |not null, primary key   |
-|is_like   |boolean   |not null (lets us store likes and dislikes in same table)   |
-|video_id   |integer   |not null, foreign key, indexed  |
-|user_id   |integer   |not null, foreign key, indexed   |
-|created_at   |datetime   |not null   |
-|updated_at   |datetime   |not null   |
-
-index on [:video_id, :user_id], unique: true
-
 # Comments
 
 |column name   |type   |notes  |
@@ -49,18 +37,21 @@ index on [:video_id, :user_id], unique: true
 |created_at   |datetime   |not null   |
 |updated_at   |datetime   |not null   |
 
-
 * author_id references a user 
 
-# Comment_likes
+# likes 
+//polymorphic association; allows one table for likes on both videos and comments 
+//belongs to :likeable
+
 |column name   |type   |notes  |
 |---|---|---|
 |id   |integer   |not null, primary key   |
-|is_like   |boolean   |not null (lets us store likes and dislikes in same table)   |
-|comment_id   |integer   |not null, foreign key, indexed  |
+|like_value   |integer   |not null (1 for a like, -1 for a dislike)   |
+|type   |string   |not null ("video" or "comment")   |
+|liked_object_id   |integer   |not null, foreign key, indexed  |
 |user_id   |integer   |not null, foreign key, indexed   |
 
-index on [:comment_id, :user_id], unique: true
+index on [:liked_object_id, :user_id], unique: true
 
 # Subscriptions (join table)
 
