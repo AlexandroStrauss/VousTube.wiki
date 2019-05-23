@@ -40,7 +40,8 @@
 * author_id references a user 
 
 # likes 
-polymorphic association; allows one table for likes on both videos and comments 
+polymorphic association; allows one table for likes on both videos and comments
+ 
 belongs to :likeable
 
 |column name   |type   |notes  |
