@@ -47,39 +47,27 @@
             id: 1,
             title: "We Play A Video Game And Don't Yell!",
             description: "Me and my friends get together for a productive gaming session while using our inside voices!",
-            author_id: 1
+            author_id: 1,
+            num_likes: 1, 
+            num_dislikes: 1 
+
         },
         2: {
             id: 2,
             title: "YouTube vs. VousTube",
             description: "An analysis of why VousTube is better",
-            author_id: 2
+            author_id: 2,
+            num_likes: 1, 
+            num_dislikes: 0, 
         },
         3: {
             id: 3,
             title: "SCARIEST GAME EVER!!!",
             description: "_Horizon: Zero Dawn_ has some terrifying creature designs, but they unnerve me more than they make me want to scream",
-            author_id: 1 
-        }
-    },
-    likes: {
-        1: {
-            id: 1,
-            is_like: false, //allows likes and dislikes to be objects of the same type. this is a dislike
-            video_id: 1,
-            user_id: 3
-        },
-        2: {
-            id: 3,
-            is_like: true,
-            video_id: 1,
-            user_id: 2
-        },
-        3: {
-            id: 3, 
-            is_like: true,
-            video_id: 2,
-            user_id: 2
+            author_id: 1,
+            num_likes: 0, 
+            num_dislikes: 0
+ 
         }
     },
     comments: {
@@ -89,29 +77,19 @@
             author_id: 3,
             parent_comment_id: null,   //not every comment has a parent comment
             body: "I prefer more yelling in my gaming content 0/10"
+            num_likes: 0, 
+            num_dislikes: 1, 
         },
         2: {
             id: 2,
             video_id: 1,
             author_id: 1,
             parent_comment_id: 1, 
+            num_likes: 1, 
+            num_dislikes: 0, 
             body: "well then this isn't the channel for you buddy"
         }
     },
-    comment_likes: {
-        1: {
-            id: 1,
-            comment_id: 1,
-            user_id: 1,
-            is_like: false     //same as video likes/dislikes
-        },
-        2: {
-            id: 2, 
-            comment_id: 2,
-            user_id: 2,
-            is_like: true
-        }
-    }
   }
 }
 
