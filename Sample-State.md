@@ -47,8 +47,8 @@
     videos: {
         1: {
             id: 1,
-            title: "We Play A Video Game!",
-            description: "Me and my friends get together for a productive gaming session!",
+            title: "We Play A Video Game And Don't Yell!",
+            description: "Me and my friends get together for a productive gaming session while using our inside voices!",
             author_id: 1
         },
         2: {
@@ -60,7 +60,7 @@
         3: {
             id: 3,
             title: "SCARIEST GAME EVER!!!",
-            description: "_Horizon: Zero Dawn_ has some terrifying creature designs!",
+            description: "_Horizon: Zero Dawn_ has some terrifying creature designs, but they unnerve me more than they make me want to scream",
             author_id: 1 
         }
     },
