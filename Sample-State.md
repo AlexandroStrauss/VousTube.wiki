@@ -11,7 +11,7 @@
             username: "BrrapLiveCake",
             authored_video_ids: [1, 3],
             authored_comment_ids: [2],
-            subscribed_channel_ids: [2],  //perhaps these next four lines are overkill?
+            subscribed_channel_ids: [2],  
             liked_video_ids: [2],
             disliked_video_ids: [],
             liked_comment_ids: [],
@@ -23,7 +23,6 @@
             authored_video_ids: [2],
             authored_comment_ids: [],
             subscribed_channel_ids: [1],
-
             liked_video_ids: [1],
             disliked_video_ids: [],
             liked_comment_ids: [2],
@@ -36,7 +35,6 @@
             authored_video_ids: [], //not every user makes videos and that's ok
             authored_comment_ids: [1],
             subscribed_channel_ids: [1],
-
             liked_video_ids: [],
             disliked_video_ids: [1],
             liked_comment_ids: [],
@@ -112,18 +110,6 @@
             comment_id: 2,
             user_id: 2,
             is_like: true
-        }
-    }
-    subscriptions: { 
-        1: {
-            id: 1,
-            user_id: 1,   //both user_id and channel_id are User instances. the user here subscribes to a channel
-            channel_id: 2
-        },
-        2: {
-            id: 2,
-            user_id: 2,
-            channel_id: 1
         }
     }
   }
