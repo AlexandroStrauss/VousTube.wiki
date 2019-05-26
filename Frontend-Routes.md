@@ -9,7 +9,9 @@ Our components are organized as follows:
 The following routes, defined in App, will render components between NavBar and Footer.
 
 * /
-* * VideoIndex
+* * VideoSidebarIndex // should appear on every page as part of sidebar
+* * * VideoSidebarIndexItem
+* * VideoIndex       // should only appear on splash page
 * * * VideoIndexItem
 
 * /login
@@ -20,10 +22,9 @@ The following routes, defined in App, will render components between NavBar and 
 
 * /subscriptions
 * * VideoIndex
-
 * * * VideoIndexItem
-* /users/:userId
 
+* /users/:userId
 * * ProfileComponent
 * * VideoIndex
 * * * VideoIndexItem
@@ -32,11 +33,7 @@ The following routes, defined in App, will render components between NavBar and 
 * * VideoForm
 
 * /videos/videoId
+* * VideoShow
+* * CommentForm // both write and edit a comment
 * * CommentIndex
 * * * CommentIndexItem
-
-* /videos/:videoId/comments/new
-* * CommentForm
-
-* /videos/:videoId/comments/:commentId/edit
-* * CommentForm
