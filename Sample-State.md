@@ -103,6 +103,8 @@
     commentForm: ["Comment can't be blank"]
   },
   session: { currentUserId: 1 }
+
+
 }
 
 		
