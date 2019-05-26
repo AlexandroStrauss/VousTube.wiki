@@ -47,6 +47,7 @@
             id: 1,
             title: "We Play A Video Game And Don't Yell!",
             description: "Me and my friends get together for a productive gaming session while using our inside voices!",
+            thumbnail_img: "positive_gaming.jpg",
             author_id: 1,
             num_likes: 1, 
             num_dislikes: 1 
@@ -56,6 +57,7 @@
             id: 2,
             title: "YouTube vs. VousTube",
             description: "An analysis of why VousTube is better",
+            thumbnail_img: "tube_comparator.jpg",
             author_id: 2,
             num_likes: 1, 
             num_dislikes: 0, 
@@ -64,6 +66,7 @@
             id: 3,
             title: "SCARIEST GAME EVER!!!",
             description: "_Horizon: Zero Dawn_ has some terrifying creature designs, but they unnerve me more than they make me want to scream",
+            thumbnail_img: "horizon_photoshop.jpg",
             author_id: 1,
             num_likes: 0, 
             num_dislikes: 0
