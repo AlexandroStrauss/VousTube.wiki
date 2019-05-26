@@ -94,6 +94,15 @@
         }
     },
   }
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username or password"],
+    videoForm: ["You must upload a video"], ["Video needs a title"], ["Video needs a description"],
+    commentForm: ["Comment can't be blank"]
+  },
+  session: { currentUserId: 1 }
 }
 
 		
