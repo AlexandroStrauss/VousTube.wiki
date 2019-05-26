@@ -9,6 +9,10 @@
 * GET /api/users/:id – returns channel information: primarily uploaded videos, but also potentially the option to subscribe
 * POST /api/users – sign up
 
+## session
+* POST /api/session
+* DELETE /api/session
+
 ## videos
 
 * GET /api/videos – returns relevant videos, filtered by data/params
