@@ -15,19 +15,19 @@
 * * Can adjust volume
 * * Certain button presses affect playback (press spacebar to play/pause, M to mute, left/right arrow keys go forward/back 5 seconds, double click to go fullscreen)
 
-**Likes/dislikes for videos**
+**4. Likes/dislikes for videos**
 * Buttons beneath video
 * Displays dynamic bar of likes/dislikes ratio and totals
 * Need to be signed in to like/dislike
 * Can be disabled by uploader
 
-**Comments**
+**5. Comments**
 * Can reply to a parent comment
 * Need to be signed in to comment
 * Can be disabled by uploader
 * Can be moderated/deleted by uploader? 
 
-**Search**
+**6. Search**
 * Displays videos with relevant keywords
 * Search bar has near-instantaneous autocomplete
 * Can sort search results by various categories (upload date, number of views, length, video quality, "relevance")
