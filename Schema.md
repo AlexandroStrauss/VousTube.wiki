@@ -19,7 +19,7 @@
 |id   |integer   |not null, primary key   |
 |title   |string   |not null   |
 |description   |text   |not null   |
-|thumbnail_img   |text   |not null   |
+|thumbnail_img   |text   |can be null: default thumbnail is taken from frame in the video   |
 |author_id   |integer   |not null, foreign key, indexed   |
 |created_at   |datetime   |not null   |
 |updated_at   |datetime   |not null   |
