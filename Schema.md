@@ -9,7 +9,7 @@
 |session_token   |string   |not null, unique, indexed  |
 |created_at   |datetime   |not null   |
 |updated_at   |datetime   |not null   |
-|verified   |boolean   |not null (stretch goal: give verified users a check mark)   |
+|verified   |boolean   |have the option to give verified users a check mark  |
 
 * index on username, email, session_token, unique: true
 
