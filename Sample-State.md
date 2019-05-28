@@ -2,7 +2,6 @@
 
 {
   entities: {
-          //not really sure why the top line isn't rendering in MD?
 	users: {
         1: {
             id: 1,
