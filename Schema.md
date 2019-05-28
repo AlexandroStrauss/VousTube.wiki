@@ -5,7 +5,6 @@
 |id   |integer  |not null, primary key   |
 |username   |string  |not null, unique, indexed   |
 |email   |string   |not null, unique, indexed   |
-|profile_img   |string   |can be null or unique: if none is uploaded, user gets a default profile pic   |
 |password_digest   |string   |not null, unique   |
 |session_token   |string   |not null, unique, indexed  |
 |created_at   |datetime   |not null   |
