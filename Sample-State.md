@@ -7,7 +7,9 @@
         1: {
             id: 1,
             username: "BrrapLiveCake",
+            email: "business@brc.com",
             profile_img: "brc_photoshop.jpg",
+            verified: true,
             authored_video_ids: [1, 3],
             authored_comment_ids: [2],
             subscribed_channel_ids: [2],  
@@ -19,7 +21,9 @@
         2: {
             id: 2, 
             username: "Talking Video Games",
+            email: "janedoe@gmail.com",
             profile_img: "video_games.jpg",
+            verified: false,
             authored_video_ids: [2],
             authored_comment_ids: [],
             subscribed_channel_ids: [1],
@@ -32,7 +36,9 @@
         3: {
             id: 3,
             username: "xXx_g4m3r_xXx", 
+            email: "sonic123456@yahoo.com",
             profile_img: null,      //this user hasn't uploaded a profile pic, and so has a default one instead
+            verified: false,
             authored_video_ids: [], //not every user makes videos and that's ok
             authored_comment_ids: [1],
             subscribed_channel_ids: [1],
